@@ -1,0 +1,9 @@
+body{
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
